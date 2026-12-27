@@ -81,8 +81,10 @@ and a little dragon tail. 🐉✨
 ## 🚀 Getting started
 
 1. Install [Morphe Manager](https://morphe.software) 📲
-2. Add this repo as a patch source (Sources → +), or download the
-   `.mpp` bundle from Releases and add it as a local source
+2. Add Arcgon as a patch source with one tap:
+   [**➕ Add Arcgon to Morphe**](https://morphe.software/add-source?github=Daaarlis/Arcgon-Morphe&name=Arcgon)
+   — or add it manually in Morphe Manager (Sources → +), or download
+   the `.mpp` bundle from Releases and add it as a local source
 3. Pick **Arc Search 1.12.11**, select the Arcgon patches, and patch ✨
 4. Install the result next to your Arc Search and enjoy 🐉
 
