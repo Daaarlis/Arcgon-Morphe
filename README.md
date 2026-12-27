@@ -90,17 +90,102 @@ and a little dragon tail. 🐉✨
   ("Arcgon Morphe") — installs **side-by-side** with Arc Search,
   your original app and data stay untouched 🤍
 
-## 🚀 Getting started
+## 🚀 How to patch Arc Search with Morphe (complete guide)
 
-1. Install [Morphe Manager](https://morphe.software) 📲
-2. Add Arcgon as a patch source with one tap:
-   [**➕ Add Arcgon to Morphe**](https://morphe.software/add-source?github=Daaarlis/Arcgon-Morphe&name=Arcgon)
-   — or add it manually in Morphe Manager (Sources → +), or download
-   the `.mpp` bundle from Releases and add it as a local source
-3. Pick **Arc Search 1.12.11**, select the Arcgon patches, and patch ✨
-4. Install the result next to your Arc Search and enjoy 🐉
+Arcgon is **not** a ready-made APK. You patch your own copy of
+Arc Search locally with Morphe, start to finish, like this 🐉
 
-> 💡 Morphe Desktop works too — same bundle, patched on your computer.
+### 0. What you need
+
+- 📱 An **arm64-v8a** Android phone, Android 10 or newer
+- 🌐 **Arc Search 1.12.11** (`company.thebrowser.arc`) — this exact
+  version only. Arc Search is discontinued and gone from Google Play,
+  so if you don't already have it installed, you can get that version
+  from [Aptoide](https://arc-search.en.aptoide.com/app). Check the
+  version says **1.12.11** before downloading; other versions won't
+  patch. (We don't host the Arc APK ourselves — it's The Browser
+  Company's app.)
+- 🛠️ [Morphe Manager](https://morphe.software) on your phone, **or**
+  Morphe Desktop on a computer (safer if your phone is low on RAM —
+  patching a ~117 MB app on-device can run out of memory)
+- 💾 A few hundred MB of free space for the patching process
+
+### 1. Install Morphe Manager
+
+Download and install [Morphe Manager](https://morphe.software) 📲
+If Android asks, allow it to install unknown apps — it needs that
+permission at the end to install your patched Arcgon.
+
+### 2. Add Arcgon as a patch source
+
+One tap: [**➕ Add Arcgon to Morphe**](https://morphe.software/add-source?github=Daaarlis/Arcgon-Morphe&name=Arcgon)
+
+Or manually in Morphe Manager: **Sources → +** and add this repo
+(`Daaarlis/Arcgon-Morphe`). A third option: download the `.mpp`
+bundle from this repo's **Releases** and add it as a local source.
+
+> ⚠️ If Arc Search doesn't show up in the app list later, delete the
+> Arcgon source and add it again with the one-tap link — an old or
+> half-imported source can silently contain zero patches.
+
+### 3. Get Arc Search 1.12.11 ready
+
+- **Already installed?** Perfect — Morphe can patch the installed
+  app, splits and all. Just make sure it's version **1.12.11**
+  (Settings → Apps → Arc Search).
+- **Not installed?** Download the 1.12.11 APK from
+  [Aptoide](https://arc-search.en.aptoide.com/app) and keep the file
+  handy; you'll pick it in Morphe in the next step. You don't need
+  to install stock Arc first.
+
+### 4. Patch it ✨
+
+1. Open Morphe Manager and pick **Arc Search** from the app list
+   (or choose the APK file you downloaded).
+2. Make sure the version shown is **1.12.11**.
+3. Select **all three** Arcgon patches — they work as a set:
+   - **Arcgon Gecko engine**
+   - **Arcgon resources**
+   - **Arcgon native libraries**
+4. Tap **Patch** and wait. This takes a while and the bundle is big
+   (~99 MB, because it carries the whole Gecko engine) — keep the
+   app open and the screen on.
+
+**On a computer instead:** open Morphe Desktop, add the same Arcgon
+source (or the `.mpp` from Releases), pick your Arc Search 1.12.11
+APK, select the same three patches, patch, then copy the result to
+your phone and install it.
+
+### 5. Install Arcgon
+
+When patching finishes, tap **Install**. Arcgon installs as
+**Arcgon Morphe** (`company.thebrowser.arc.gecko.morphe`),
+**side-by-side** with stock Arc Search — your original app and its
+data are untouched, and you can uninstall either one independently.
+No signature conflict, no need to remove anything first 🤍
+
+### 6. First run 🐉
+
+Open Arcgon Morphe and enjoy: install uBlock Origin or Dark Reader
+from the Extensions section (every install asks for confirmation),
+try the tab strip in Settings, long-press a link for
+*Open in Pop-up*, and set your AI provider key if you want
+Summarize / Browse for Me back.
+
+### 🩹 Troubleshooting
+
+- **Arc Search missing from Morphe's list** → delete the Arcgon
+  source and re-add it with the one-tap link in step 2.
+- **Patch fails / app not compatible** → your Arc Search isn't
+  1.12.11 arm64. Check the version and architecture; that's the
+  only supported target.
+- **Patching crashes or runs out of memory** → use Morphe Desktop
+  on a computer instead; same bundle, same result.
+- **Install blocked** → allow Morphe Manager to install unknown
+  apps in Android settings, then install again.
+- **Something looks off after updating the bundle** → re-patch from
+  a clean stock Arc Search 1.12.11; don't patch an already-patched
+  Arcgon.
 
 ## 🛠️ How the patches are built
 
