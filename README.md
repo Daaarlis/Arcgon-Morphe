@@ -55,6 +55,12 @@ and a little dragon tail. 🐉✨
 | **Updates popup** | "Important updates…" 😴 | removed, forever |
 | **Package** | `company.thebrowser.arc` | `company.thebrowser.arc.gecko.morphe`, side-by-side |
 
+## 📸 Screenshots
+
+| **Splash** | **Gecko engine** | **Settings** |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/splash.png" alt="Arcgon splash screen" width="240"> | <img src="assets/screenshots/gecko-engine.png" alt="Gecko engine settings" width="240"> | <img src="assets/screenshots/settings.png" alt="Arcgon settings" width="240"> |
+
 ## ✨ What's inside
 
 - 🦊 **Gecko engine** in every tab — real web compatibility, real extensions
