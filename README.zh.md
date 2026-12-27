@@ -57,7 +57,7 @@ Arcgon 不是现成的 APK。你用 Morphe 在自己的设备上给自己的 Arc
 ### 0. 你需要什么
 
 - 📱 一台 **arm64-v8a** 安卓手机，Android 10 或更高
-- 🌐 **Arc Search 1.12.11**（`company.thebrowser.arc`），仅此版本。Arc Search 已停更并从 Google Play 下架，如果你还没装，可以从 [Aptoide](https://arc-search.en.aptoide.com/app) 获取这个版本。下载前确认版本是 **1.12.11**，其他版本无法打补丁。（我们不托管 Arc 的 APK，它是 The Browser Company 的应用。）
+- 🌐 **Arc Search 1.12.11**（`company.thebrowser.arc`），仅此版本。Arc Search 已停更并从 Google Play 下架，如果你还没装，可以从 [APKCUBE](https://apkcube.com/arc-search-find-it-faster/company.thebrowser.arc/download) 获取这个版本。下载前确认版本是 **1.12.11**，其他版本无法打补丁。（我们不托管 Arc 的 APK，它是 The Browser Company 的应用。）
 - 🛠️ 手机上的 [Morphe Manager](https://morphe.software)，**或者**电脑上的 Morphe Desktop（手机内存小的话更稳妥，在手机上给约 117 MB 的应用打补丁可能会内存不足）
 - 💾 几百 MB 空闲空间用于打补丁过程
 
@@ -76,7 +76,7 @@ Arcgon 不是现成的 APK。你用 Morphe 在自己的设备上给自己的 Arc
 ### 3. 准备好 Arc Search 1.12.11
 
 - **已经装了？** 太好了，Morphe 可以直接给已安装的应用打补丁，包括它的分包。只要确认版本是 **1.12.11**（设置 → 应用 → Arc Search）。
-- **还没装？** 从 [Aptoide](https://arc-search.en.aptoide.com/app) 下载 1.12.11 的 APK 并留好文件，下一步在 Morphe 里选它。不需要先安装原版 Arc。
+- **还没装？** 从 [APKCUBE](https://apkcube.com/arc-search-find-it-faster/company.thebrowser.arc/download) 下载 1.12.11 的 APK 并留好文件，下一步在 Morphe 里选它。不需要先安装原版 Arc。
 
 ### 4. 打补丁 ✨
 

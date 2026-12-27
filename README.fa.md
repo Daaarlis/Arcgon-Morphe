@@ -57,7 +57,7 @@ Arcgon یه APK آماده نیست. نسخه خودت از Arc Search رو با
 ### ۰. چی لازم داری
 
 - 📱 گوشی اندرویدی **arm64-v8a**، اندروید ۱۰ یا بالاتر
-- 🌐 **Arc Search 1.12.11** (`company.thebrowser.arc`)، فقط همین نسخه. Arc Search دیگه ادامه نداره و از Google Play حذف شده، پس اگه نصبش نداری می‌تونی همین نسخه رو از [Aptoide](https://arc-search.en.aptoide.com/app) بگیری. قبل دانلود چک کن نسخه‌اش **1.12.11** باشه؛ نسخه‌های دیگه پچ نمی‌شن. (ما خودمون APK آرک رو میزبانی نمی‌کنیم، اپ مال The Browser Company هست.)
+- 🌐 **Arc Search 1.12.11** (`company.thebrowser.arc`)، فقط همین نسخه. Arc Search دیگه ادامه نداره و از Google Play حذف شده، پس اگه نصبش نداری می‌تونی همین نسخه رو از [APKCUBE](https://apkcube.com/arc-search-find-it-faster/company.thebrowser.arc/download) بگیری. قبل دانلود چک کن نسخه‌اش **1.12.11** باشه؛ نسخه‌های دیگه پچ نمی‌شن. (ما خودمون APK آرک رو میزبانی نمی‌کنیم، اپ مال The Browser Company هست.)
 - 🛠️ [Morphe Manager](https://morphe.software) روی گوشی، **یا** Morphe Desktop روی کامپیوتر (اگه رم گوشیت کمه امن‌تره، پچ کردن یه اپ حدود ۱۱۷ مگی روی گوشی ممکنه حافظه کم بیاره)
 - 💾 چند صد مگ فضای خالی برای فرایند پچ
 
@@ -76,7 +76,7 @@ Arcgon یه APK آماده نیست. نسخه خودت از Arc Search رو با
 ### ۳. Arc Search 1.12.11 رو آماده کن
 
 - **از قبل نصبه؟** عالیه، Morphe می‌تونه همون اپ نصب‌شده رو با همه اسپلیت‌هاش پچ کنه. فقط مطمئن شو نسخه‌اش **1.12.11** هست (Settings → Apps → Arc Search).
-- **نصب نیست؟** APK نسخه 1.12.11 رو از [Aptoide](https://arc-search.en.aptoide.com/app) دانلود کن و فایلش رو نگه دار؛ قدم بعدی توی Morphe انتخابش می‌کنی. لازم نیست اول Arc اصلی رو نصب کنی.
+- **نصب نیست؟** APK نسخه 1.12.11 رو از [APKCUBE](https://apkcube.com/arc-search-find-it-faster/company.thebrowser.arc/download) دانلود کن و فایلش رو نگه دار؛ قدم بعدی توی Morphe انتخابش می‌کنی. لازم نیست اول Arc اصلی رو نصب کنی.
 
 ### ۴. پچش کن ✨
 

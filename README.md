@@ -101,7 +101,7 @@ Arc Search locally with Morphe, start to finish, like this 🐉
 - 🌐 **Arc Search 1.12.11** (`company.thebrowser.arc`) — this exact
   version only. Arc Search is discontinued and gone from Google Play,
   so if you don't already have it installed, you can get that version
-  from [Aptoide](https://arc-search.en.aptoide.com/app). Check the
+  from [APKCUBE](https://apkcube.com/arc-search-find-it-faster/company.thebrowser.arc/download). Check the
   version says **1.12.11** before downloading; other versions won't
   patch. (We don't host the Arc APK ourselves — it's The Browser
   Company's app.)
@@ -134,7 +134,7 @@ bundle from this repo's **Releases** and add it as a local source.
   app, splits and all. Just make sure it's version **1.12.11**
   (Settings → Apps → Arc Search).
 - **Not installed?** Download the 1.12.11 APK from
-  [Aptoide](https://arc-search.en.aptoide.com/app) and keep the file
+  [APKCUBE](https://apkcube.com/arc-search-find-it-faster/company.thebrowser.arc/download) and keep the file
   handy; you'll pick it in Morphe in the next step. You don't need
   to install stock Arc first.
 
