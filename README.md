@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [فارسی](README.fa.md) · [中文](README.zh.md)
+
 ![Arcgon banner](assets/banner.png)
 
 # 🐉 Arcgon
@@ -55,12 +57,6 @@ and a little dragon tail. 🐉✨
 | **Updates popup** | "Important updates…" 😴 | removed, forever |
 | **Package** | `company.thebrowser.arc` | `company.thebrowser.arc.gecko.morphe`, side-by-side |
 
-## 📸 Screenshots
-
-| **Splash** | **Gecko engine** | **Settings** |
-| :---: | :---: | :---: |
-| <img src="assets/screenshots/splash.png" alt="Arcgon splash screen" width="240"> | <img src="assets/screenshots/gecko-engine.png" alt="Gecko engine settings" width="240"> | <img src="assets/screenshots/settings.png" alt="Arcgon settings" width="240"> |
-
 ## ✨ What's inside
 
 - 🦊 **Gecko engine** in every tab — real web compatibility, real extensions
@@ -74,6 +70,16 @@ and a little dragon tail. 🐉✨
 - 📥 **External download manager** support + silent internal download notifications
 - 🎨 **Arcgon branding** — layered adaptive icon (dragon tail in the
   monochrome layer, so themed icons & icon packs keep it 🐉)
+
+## 📸 Screenshots
+
+<div align="center">
+
+<img src="assets/screenshots/splash.png" width="240" alt="Arcgon splash">
+<img src="assets/screenshots/gecko-engine.png" width="240" alt="Gecko engine, Firefox on Linux">
+<img src="assets/screenshots/settings.png" width="240" alt="Arcgon app settings">
+
+</div>
 
 ## 📦 Compatibility
 
